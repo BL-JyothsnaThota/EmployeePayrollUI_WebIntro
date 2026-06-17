@@ -1,0 +1,86 @@
+/* Dashboard.css */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f5f5f5;
+}
+
+.main-container {
+    max-width: 100%;
+    margin: auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+.main-container > div:first-child p {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0 0 15px 0;
+    color: #333;
+}
+
+.inner-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.inner-container button {
+    background-color: #9acd32; /* light mehendi green */
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.inner-container button:hover {
+    background-color: #7aa62b;
+}
+
+/* Table Styling */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th, .table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Table Header */
+.table thead th {
+    background-color:#42515F;
+    color: white;
+    font-weight: bold;
+}
+
+/* Department text only in yellow */
+.table td:nth-child(3) span,
+.table td:nth-child(3) {
+    color: #ffd700; /* yellow */
+    font-weight: bold;
+}
+
+/* Actions Icons */
+.table td i {
+    margin: 0 5px;
+    cursor: pointer;
+    color: #333;
+    transition: color 0.2s;
+}
+
+.table td i:hover {
+    color: red;
+}

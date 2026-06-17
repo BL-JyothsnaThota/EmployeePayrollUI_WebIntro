@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="../Stylings/Dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <title>
+    Dashboard
+</title></head>
+<body>
+    <div class="main-container">
+    <div >
+        <p>Employee Payroll</p>
+    </div>
+    <div class="inner-container">
+        <div>
+            Employee Details
+        </div>
+        <div>
+            <button onclick="location.href='AddEmp.html'">+ Add User</button>
+        </div>
+    </div>
+    <div>
+        <table class="table">
+            <thead>
+                <TR>
+                <th>NAME</th>
+                <TH>GENDER</TH>
+                <TH> DEPARTMENT</TH>
+                <TH>SALARY</TH>
+                <th>START DATE </th>
+                <th> ACTIONS</th>
+                </TR>
+            </thead>
+        
+            <!-- <tbody>
+                
+<tr>
+  <td><i class="fa-solid fa-user-female"></i> <span>Lakshmi Kumari Vanne</span></td>
+  <td>Female</td>
+  <td>Sales</td>
+  <td><i class="fa-solid fa-indian-rupee-sign"></i> <span>65000</span></td>
+  <td>29 Oct 2019</td>
+  <td>
+    <i class="fa-solid fa-trash" ></i>
+    <i class="fa-solid fa-pen" ></i>
+  </td>
+</tr>
+
+<tr>
+  <td><i class="fa-solid fa-user"></i> <span>Ramesh Kumar</span></td>
+  <td>Male</td>
+  <td>Marketing</td>
+  <td><i class="fa-solid fa-indian-rupee-sign"></i> <span>72000</span></td>
+  <td>15 Nov 2020</td>
+  <td>
+    <i class="fa-solid fa-trash" ></i>
+    <i class="fa-solid fa-pen" ></i>
+  </td>
+</tr>
+
+<tr>
+  <td><i class="fa-solid fa-user-female"></i> <span>Anjali Sharma</span></td>
+  <td>Female</td>
+  <td>HR</td>
+  <td><i class="fa-solid fa-indian-rupee-sign"></i> <span>58000</span></td>
+  <td>03 Mar 2021</td>
+  <td>
+    <i class="fa-solid fa-trash"></i>
+    <i class="fa-solid fa-pen"></i>
+  </td>
+</tr>
+
+<tr>
+  <td><i class="fa-solid fa-user"></i> <span>Rajesh Verma</span></td>
+  <td>Male</td>
+  <td>IT</td>
+  <td><i class="fa-solid fa-indian-rupee-sign"></i> <span>88000</span></td>
+  <td>11 Jan 2022</td>
+  <td>
+    <i class="fa-solid fa-trash"></i>
+    <i class="fa-solid fa-pen"></i>
+  </td>
+</tr>
+
+<tr>
+  <td><i class="fa-solid fa-user-female"></i> <span>Sneha Reddy</span></td>
+  <td>Female</td>
+  <td>Finance</td>
+  <td><i class="fa-solid fa-indian-rupee-sign"></i> <span>99000</span></td>
+  <td>25 Jul 2023</td>
+  <td>
+    <i class="fa-solid fa-trash"></i>
+    <i class="fa-solid fa-pen"></i>
+  </td>
+</tr>
+
+<tr>
+  <td><i class="fa-solid fa-user"></i> <span>Amit Deshmukh</span></td>
+  <td>Male</td>
+  <td>Operations</td>
+  <td><i class="fa-solid fa-indian-rupee-sign"></i> <span>60000</span></td>
+  <td>05 Feb 2018</td>
+  <td>
+    <i class="fa-solid fa-trash"></i>
+    <i class="fa-solid fa-pen"></i>
+  </td>
+</tr>
+
+<tr>
+  <td><i class="fa-solid fa-user-female"></i> <span>Pooja Mehta</span></td>
+  <td>Female</td>
+  <td>Customer Support</td>
+  <td><i class="fa-solid fa-indian-rupee-sign"></i> <span>45000</span></td>
+  <td>14 Aug 2019</td>
+  <td>
+    <i class="fa-solid fa-trash"></i>
+    <i class="fa-solid fa-pen"></i>
+  </td>
+</tr>
+
+<tr>
+  <td><i class="fa-solid fa-user"></i> <span>Vikram Singh</span></td>
+  <td>Male</td>
+  <td>Engineering</td>
+  <td><i class="fa-solid fa-indian-rupee-sign"></i> <span>120000</span></td>
+  <td>20 Dec 2020</td>
+  <td>
+    <i class="fa-solid fa-trash"></i>
+    <i class="fa-solid fa-pen"></i>
+  </td>
+</tr>
+
+<tr>
+  <td><i class="fa-solid fa-user-female"></i> <span>Kavya Nair</span></td>
+  <td>Female</td>
+  <td>Design</td>
+  <td><i class="fa-solid fa-indian-rupee-sign"></i> <span>70000</span></td>
+  <td>09 May 2021</td>
+  <td>
+    <i class="fa-solid fa-trash"></i>
+    <i class="fa-solid fa-pen"></i>
+  </td>
+</tr>
+
+<tr>
+  <td><i class="fa-solid fa-user"></i> <span>Deepak Yadav</span></td>
+  <td>Male</td>
+  <td>Logistics</td>
+  <td><i class="fa-solid fa-indian-rupee-sign"></i> <span>55000</span></td>
+  <td>12 Jun 2019</td>
+  <td>
+    <i class="fa-solid fa-trash"></i>
+    <i class="fa-solid fa-pen"></i>
+  </td>
+</tr>
+
+<tr>
+  <td><i class="fa-solid fa-user-female"></i> <span>Ritika Chauhan</span></td>
+  <td>Female</td>
+  <td>Admin</td>
+  <td><i class="fa-solid fa-indian-rupee-sign"></i> <span>48000</span></td>
+  <td>22 Jan 2020</td>
+  <td>
+    <i class="fa-solid fa-trash"></i>
+    <i class="fa-solid fa-pen"></i>
+  </td>
+</tr>
+
+<tr>
+  <td><i class="fa-solid fa-user"></i> <span>Suresh Patil</span></td>
+  <td>Male</td>
+  <td>Accounts</td>
+  <td><i class="fa-solid fa-indian-rupee-sign"></i> <span>67000</span></td>
+  <td>17 Sep 2021</td>
+  <td>
+    <i class="fa-solid fa-trash"></i>
+    <i class="fa-solid fa-pen"></i>
+  </td>
+</tr>
+
+<tr>
+  <td><i class="fa-solid fa-user-female"></i> <span>Meena Iyer</span></td>
+  <td>Female</td>
+  <td>Legal</td>
+  <td><i class="fa-solid fa-indian-rupee-sign"></i> <span>85000</span></td>
+  <td>30 Nov 2022</td>
+  <td>
+    <i class="fa-solid fa-trash"></i>
+    <i class="fa-solid fa-pen"></i>
+  </td>
+</tr>
+
+
+<tr>
+  <td><i class="fa-solid fa-user-female"></i> <span>Neha Gupta</span></td>
+  <td>Female</td>
+  <td>Training</td>
+  <td><i class="fa-solid fa-indian-rupee-sign"></i> <span>52000</span></td>
+  <td>18 Oct 2019</td>
+  <td>
+    <i class="fa-solid fa-trash"></i>
+    <i class="fa-solid fa-pen"></i>
+  </td>
+</tr>
+
+              </tbody> -->
+        <tbody id="employeeTableBody"></tbody>
+            </table>
+    </div>
+    </div>
+</body>
+<script src="../Functionalities/Dashboard.js"></script>
+</html>

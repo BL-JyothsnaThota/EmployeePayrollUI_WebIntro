@@ -1,0 +1,120 @@
+/* Reset default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.main-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  width: 550px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Align labels and inputs */
+.form-row {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+label {
+  font-weight: bold;
+  color: #444;
+}
+
+/* Textboxes, selects, textarea */
+input[type="text"],
+select,
+textarea {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 100%;
+  font-size: 14px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* Radio/Checkbox groups */
+.input-group {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.input-group label {
+  font-weight: normal;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Profile images round */
+.input-group img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.input-group input[type="radio"]:checked + img {
+  border-color: #007bff;
+}
+
+/* Buttons */
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 25px;
+}
+
+.right-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+ 
+}
+.error {
+  color: red;
+  font-size: 12px;
+  display: block;
+  margin-top: 4px;
+}
+/* Special styling for Start Date dropdowns */
+.form-row .input-group select {
+  width: auto;          /* prevent full width */
+  flex: 1;              /* allow equal spacing */
+  min-width: 90px;      /* so they don’t shrink too much */
+}
+
+.form-row .input-group {
+  display: flex;
+  gap: 10px;            /* spacing between Day, Month, Year */
+}
